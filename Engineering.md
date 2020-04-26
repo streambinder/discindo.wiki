@@ -24,7 +24,7 @@ In fact, every storage provider is extending a generic (and abstract) `Provider`
 - `nice_name()` : used to represent in a human-readable way the provider
 - `is_supporting()` : used to ask a provider if it's actually able to handle a URI to download content (chunks) from it
 - `max_chunk_size()` : used to indicate the maximum byte size sequence allowed by the provider
-- `trottle()` : used to trottle requests to the provider when a `TrottlingException` gets caught
+- `throttle()` : used to throttle requests to the provider when a `ThrottlingException` gets caught
 
 ### Upload
 
