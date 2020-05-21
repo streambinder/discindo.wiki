@@ -4,7 +4,7 @@ Chopper is written using Python and has been thought to be free from every exter
 
 ## Package manager
 
-Installation from repositories is only available for Solus-Project users which have enabled [`ashtray`](/doc/ashtray) repository:
+Installation from repositories is only available for Solus-Project users which have enabled [Theca](/doc/theca) repository:
 
 ```bash
 eopkg it -y chopper
