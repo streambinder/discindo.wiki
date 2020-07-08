@@ -15,6 +15,6 @@ eopkg it -y chopper
 ```bash
 git clone https://github.com/streambinder/chopper.git
 cd chopper
-zeus install || python3 setup.py install
+make install || python3 setup.py install
 chopper -h
 ```
